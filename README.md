@@ -36,7 +36,7 @@ Distributed computing principles and P2P distributed computation, covering perso
 |---|---|
 | `README.md` | 项目概要（本文件） / Project summary (this file) |
 | `项目推进流程说明.txt` | 项目推进流程说明 / Project roadmap (steps to advance the project) |
-| `LICENSE` | GNU GPL v3 许可证 / GNU GPL v3 license |
+| `LICENSE` | MIT 许可证 / MIT License |
 | `.gitignore` | Git 忽略规则 / Git ignore rules |
 | `critical-line/` | 临界线超节点计算 / Critical-line supernode computation |
 
@@ -58,3 +58,9 @@ What it computes is sign changes of the Hardy function Z(t), a numerical check o
 本仓库的计算代码从 `critical-line/` 开始。
 
 Computation code in this repository starts at `critical-line/`.
+
+## 许可证 / License
+
+本仓库以 MIT 许可证发布。软件按原样提供，不提供任何担保；作者不就使用本仓库内容产生的索赔、损害或其他责任负责。全文见 `LICENSE`。
+
+This repository is released under the MIT License. The software is provided as is, without warranty. The author is not liable for claims, damages, or other liability arising from use of this repository. See `LICENSE`.
