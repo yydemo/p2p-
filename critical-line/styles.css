@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4efe6;
+  --color-surface: #fffaf3;
+  --color-ink: #1c1915;
+  --color-muted: #6f675e;
+  --color-line: #e3dacb;
+  --color-critical: #9f2d2d;
+  --font-display: "Fraunces", "Songti SC", "Noto Serif SC", serif;
+  --font-sans: "Outfit", "PingFang SC", "Noto Sans SC", sans-serif;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      linear-gradient(180deg, transparent 0, transparent 31px, var(--color-line) 32px),
+      linear-gradient(90deg, transparent 0, transparent 31px, color-mix(in srgb, var(--color-line) 70%, transparent) 32px);
+    background-size: 32px 32px;
+    background-color: var(--color-paper);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}

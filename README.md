@@ -38,7 +38,23 @@ Distributed computing principles and P2P distributed computation, covering perso
 | `项目推进流程说明.txt` | 项目推进流程说明 / Project roadmap (steps to advance the project) |
 | `LICENSE` | GNU GPL v3 许可证 / GNU GPL v3 license |
 | `.gitignore` | Git 忽略规则 / Git ignore rules |
+| `critical-line/` | 临界线超节点计算 / Critical-line supernode computation |
 
-本仓库目前尚无源代码。
 
-There is no source code in this repository yet.
+## 5、临界线 / 5. Critical line
+
+按昇腾 960 超节点的分法做的第一份计算代码，放在 `critical-line/`。
+
+The first computation code, split the way an Ascend 960 supernode is split, lives in `critical-line/`.
+
+不是预先生成 960 份任务。超节点把已经找到的散点算力收成一台逻辑机器：手机 CPU、普通 CPU、GPU、TPU，谁在就编进来，按算力切黎曼临界线上的高度，结果写回同一处。借的是「很多芯片、统一编址、一台机器」这个分法，不是昇腾硬件本身。
+
+This is not a pre-generated batch of 960 tasks. The supernode gathers whatever spare chips are already there — phone CPUs, general CPUs, GPUs, TPUs — into one logical machine, cuts the Riemann critical line by throughput, and writes the results back to one place. It borrows the idea of many chips, one address space, one machine. It is not the Ascend hardware itself.
+
+算的是 Hardy 函数 Z(t) 的变号，用来数值核对临界线上的零点。
+
+What it computes is sign changes of the Hardy function Z(t), a numerical check of zeros on the critical line.
+
+本仓库的计算代码从 `critical-line/` 开始。
+
+Computation code in this repository starts at `critical-line/`.
