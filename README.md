@@ -39,6 +39,7 @@ Distributed computing principles and P2P distributed computation, covering perso
 | `LICENSE` | MIT 许可证 / MIT License |
 | `.gitignore` | Git 忽略规则 / Git ignore rules |
 | `critical-line/` | 临界线超节点计算 / Critical-line supernode computation |
+| `web-node/` | 网页算力，点开即用 / In-page compute, no install |
 
 
 ## 5、临界线 / 5. Critical line
@@ -64,3 +65,10 @@ Computation code in this repository starts at `critical-line/`.
 本仓库以 MIT 许可证发布。软件按原样提供，不提供任何担保；作者不就使用本仓库内容产生的索赔、损害或其他责任负责。全文见 `LICENSE`。
 
 This repository is released under the MIT License. The software is provided as is, without warranty. The author is not liable for claims, damages, or other liability arising from use of this repository. See `LICENSE`.
+
+## 6、页算 / 6. In-page compute
+
+不装 App。打开网页，点一下，当前设备的 CPU 和 GPU 按区块链游戏那种方式领一块数据、算完、把更新写上链。代码在 `web-node/`。TPU 网页调不到。页面被系统挂起后就不能继续算。
+
+No app. Open the page and click once. The current device's CPU and GPU take a chunk of data, compute it, and write an update onto the chain, the way a browser chain game stays active only while the page is open. Code is in `web-node/`. A TPU is not reachable from the page. Computing stops if the system suspends the page.
+
